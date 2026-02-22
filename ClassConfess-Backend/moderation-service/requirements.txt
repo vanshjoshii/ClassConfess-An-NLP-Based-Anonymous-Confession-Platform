@@ -1,0 +1,6 @@
+flask
+nltk
+textblob
+transformers
+torch
+langdetect
